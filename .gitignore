@@ -1,0 +1,15 @@
+# Entorno virtual
+venv/
+
+# Archivos de Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Archivos de Django
+*.log
+staticfiles/
+media/
+
+# Configuración local
+.env
