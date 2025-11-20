@@ -13,3 +13,5 @@ media/
 
 # Configuración local
 .env
+
+OverWatch/
